@@ -1,6 +1,7 @@
 *Work in progress*
 
 :blue_book: Is serverside function
+
 :orange_book: Is clientside function
 
 Together, it's a shared function
