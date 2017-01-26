@@ -31,6 +31,7 @@ Inserts the full table of the player's purchased clothings into the server and c
 
 Deletes a single item from the player's table. Removes it from the database, client table and serverside table
 
-:blue_book: __PLAYER:PlayerPurcahseClothing(string name)__
+:blue_book: __PLAYER:PlayerPurchaseClothing(string name)__
 
-Inserts a single item into the database, client's table and server's table
+Inserts a single item into the database, client's table and server's table=
+
